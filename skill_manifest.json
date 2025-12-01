@@ -1,0 +1,18 @@
+{
+    "name": "GanttChartSkill",
+    "description": "生成项目甘特图",
+    "endpoints": [
+        {
+            "name": "GenerateGantt",
+            "description": "上传Excel并返回甘特图PNG",
+            "url": "https://flask-gantt-chart.vercel.app/generate-gantt",
+            "method": "POST",
+            "input": {
+                "file": "Excel file"
+            },
+            "output": {
+                "file": "PNG image"
+            }
+        }
+    ]
+}
